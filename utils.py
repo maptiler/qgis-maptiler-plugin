@@ -46,7 +46,7 @@ def is_qgs_early_resampling_enabled():
 def is_in_darkmode(threshold=383):
     """detect the Qt in Darkmode or not
 
-    This function has a dependancy on PyQt, QMessageBox.
+    This function has a dependency on PyQt, QMessageBox.
     Although Qt has no API to detect running in Darkmode or not,
     it is able to get RGB value of widgets, including UI parts of them.
     This function detect Darkmode by evaluating a sum of RGB value of the
